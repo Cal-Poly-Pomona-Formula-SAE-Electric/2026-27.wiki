@@ -9,4 +9,4 @@ Will have code documentation, project progress, etc.
 
 @suiz_, @derp9787 (Aidan R, Cheyenne) - DAQ sensor calibration
 
-@fowlst, @unnamed.burrito(Sam Bawa and Daniel) - IMU, gyroscope, and accelerometer.
+@fowlst, @unnamed.burrito (Sam Bawa and Daniel) - IMU, gyroscope, and accelerometer.
