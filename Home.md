@@ -3,7 +3,7 @@
 Will have code documentation, project progress, etc.
 
 ## Current Projects:
-@theoriginalme, @dl1905, @Fluffy29 (Chirstian O. Parkinson, David Lim, Christopher Gonzalez) - Code documentation (vcu only for now)-#
+@theoriginalme, @dl1905, @Fluffy29 (Chirstian O. Parkinson, David Lim, Christopher Gonzalez) - Code documentation (vcu only for now)
 
 @shangri_dynasty, @mountainschism (Van and Everest) - BMS refactor
 
